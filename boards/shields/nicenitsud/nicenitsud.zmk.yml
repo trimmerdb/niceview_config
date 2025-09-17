@@ -1,0 +1,7 @@
+file_format: "1"
+id: nicenitsud
+name: nicenitsud
+type: shield
+url: https://github.com/trimmerdb/nicenitsud
+requires: [i2c_oled]
+exposes: [nice_view_header]
